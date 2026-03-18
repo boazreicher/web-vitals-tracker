@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <h1>Web-Vitals Tracker</h1>
+    <button id="pin-btn" title="Pin overlay on page">📌 Pin</button>
+    <button id="clear-btn" title="Clear all data">Clear</button>
+  </div>
+  <div class="filter-bar">
+    <input id="filter-input" type="text" placeholder="Filter URLs by regex (e.g. github\.com)" spellcheck="false">
+  </div>
+  <div id="empty" class="empty" hidden>No data recorded yet. Browse some pages first.</div>
+  <div id="sections"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
